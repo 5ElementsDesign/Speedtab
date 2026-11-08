@@ -10,7 +10,7 @@ It replaces the browser new tab page with three integrated building blocks:
 
 Everything runs in the browser. There is no backend, no account, and no required cloud service.
 
-Chrome Web Store: [Speedtab](https://chromewebstore.google.com/detail/speedtab/adkjbdepojalajhfkoobiedddlnoamff)
+Get [Speedtab - Local Speed Dial & Privacy New Tab Dashboard on the Chrome Web Store](https://chromewebstore.google.com/detail/speedtab/adkjbdepojalajhfkoobiedddlnoamff) to customize your workspace with total data ownership.
 
 ![Speedtab Banner](screenshots/st-banner.1400x560.png)
 
